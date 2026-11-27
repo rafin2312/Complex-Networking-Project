@@ -62,8 +62,8 @@ See **`Networking LAB - Complex Engineering Project Report.docx`** for the compl
 ## Author
 
 **Md. Kamran Hasan Rafin**
-CSE, Southeast University, Dhaka, Bangladesh
-Student ID: 2022000000066
+CSE, Southeast University
+Dhaka, Bangladesh
 GitHub: [@rafin2312](https://github.com/rafin2312)
 
 ## License
